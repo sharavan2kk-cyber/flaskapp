@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.keystore
+*.jks
+*.pem
+*signing-key-info*
+.env
+.DS_Store
