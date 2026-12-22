@@ -1,0 +1,10 @@
+
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "org.duckdns.sharavanflask2026.twa",
+        "sha256_cert_fingerprints": ["2D:B6:C9:2F:B4:4E:E6:93:A2:D9:AC:E3:BF:E9:1B:EC:AA:87:89:B6:FC:E1:2B:3F:51:91:36:35:59:FE:2C:73"]
+      }
+    }]
+
